@@ -1,5 +1,5 @@
 {
-  "versao": "V11",
+  "versao": "V12",
   "atualizado": "2026-12-01",
   "inicio": "2027-01-01",
   "fim": "2027-12-31",
@@ -81,7 +81,7 @@
       "nome": "Clientes que voltam",
       "tese": "Os clientes não voltam porque, depois da primeira compra, a Burel quase não fala com eles.",
       "dado": "Receita de clientes recorrentes -13% em 2026. Só um email automático está ativo.",
-      "solucao": "A Casulo monta, mantém e otimiza os flows no Klaviyo (checkout abandonado, boas-vindas, pós-compra, winback). A Burel aprova uma vez a voz da marca e os limites de desconto; dentro disso, a Casulo testa e muda sem reunião.",
+      "solucao": "A Casulo monta, mantém e otimiza os flows no Klaviyo (checkout abandonado, boas-vindas, pós-compra, winback, aviso de reposição de stock). A Burel aprova uma vez a voz da marca e os limites de desconto; dentro disso, a Casulo testa e muda sem reunião.",
       "metrica": "Receita de clientes recorrentes (€42,8K em 2026, até 17 nov) e receita dos flows. Relatório mensal.",
       "entregas": [
         {
@@ -126,6 +126,29 @@
         },
         {
           "id": "C",
+          "nome": "Aviso de reposição de stock",
+          "curto": "Stock",
+          "inicio": "2027-05-03",
+          "fim": "2027-05-28",
+          "nota": "Botão \"Avisar-me\" nas peças esgotadas, com o email enviado quando voltam. Usa a solução nativa do Klaviyo, sem app extra.",
+          "cliente": "Sem tarefas.",
+          "passos": [
+            {
+              "tipo": "reuniao",
+              "data": "2027-06-09",
+              "nome": "Apresentação",
+              "feito": false
+            },
+            {
+              "tipo": "noar",
+              "data": "2027-06-14",
+              "nome": "No ar",
+              "feito": false
+            }
+          ]
+        },
+        {
+          "id": "D",
           "nome": "Campanhas do 4.º trimestre",
           "curto": "Q4",
           "inicio": "2027-08-30",
@@ -388,6 +411,62 @@
             {
               "tipo": "noar",
               "data": "2027-10-18",
+              "nome": "No ar",
+              "feito": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "08",
+      "nome": "Clientes que colecionam",
+      "tese": "Quem compra uma manta Burel tem razões para voltar (outra cor, outro padrão, um presente), mas nada o recompensa por isso.",
+      "dado": "Os clientes recorrentes gastam €566 por cliente, contra €312 dos que compram uma vez. A taxa de recompra é de 13%.",
+      "solucao": "Passaporte Burel: um programa de fidelização em que cada compra dá carimbos de padrões do arquivo, com quatro níveis e recompensas de marca em vez de descontos. Cada manta traz um QR com o seu passaporte digital (origem da lã, fábrica, cuidados) que regista a peça no programa.",
+      "metrica": "Taxa de recompra (13% hoje) e número de membros.",
+      "entregas": [
+        {
+          "id": "A",
+          "nome": "Passaporte Burel (programa de fidelização)",
+          "curto": "Passaporte",
+          "inicio": "2027-05-03",
+          "fim": "2027-06-25",
+          "nota": "Um carimbo por cada €25. Níveis Novelo, Fio, Trama e Serra (este só por convite). Recompensas: etiqueta personalizada, acesso antecipado às edições do arquivo, renovação de mantas, visita à fábrica, vantagens nos hotéis.",
+          "cliente": "Escolher as recompensas que a fábrica consegue cumprir.",
+          "passos": [
+            {
+              "tipo": "reuniao",
+              "data": "2027-07-07",
+              "nome": "Apresentação",
+              "feito": false
+            },
+            {
+              "tipo": "noar",
+              "data": "2027-07-12",
+              "nome": "No ar",
+              "feito": false
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "nome": "Passaporte digital em cada manta (QR)",
+          "curto": "QR manta",
+          "inicio": "2027-09-27",
+          "fim": "2027-10-15",
+          "nota": "O QR na etiqueta abre a história da peça e regista-a no programa. Prepara o passaporte digital de produto da UE para têxteis.",
+          "cliente": "Etiquetas com QR na produção nova.",
+          "passos": [
+            {
+              "tipo": "reuniao",
+              "data": "2027-10-27",
+              "nome": "Apresentação",
+              "feito": false
+            },
+            {
+              "tipo": "noar",
+              "data": "2027-11-02",
               "nome": "No ar",
               "feito": false
             }
