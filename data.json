@@ -1,5 +1,5 @@
 {
-  "versao": "V4",
+  "versao": "V5",
   "atualizado": "2026-12-01",
   "inicio": "2027-01-01",
   "fim": "2027-12-31",
@@ -32,31 +32,31 @@
       "tese": "Cada vez mais clientes perguntam a um assistente de IA antes de pesquisar. A Burel aparece pouco porque os dados dos produtos estão incompletos.",
       "dado": "€33K em vendas de produtos sem tipo de produto. Os resumos de IA do Google foram uma das causas da queda na Alemanha em 2026.",
       "solucao": "Dados de produto completos (tipo, material, dimensões, cuidados), dados estruturados em todas as páginas, catálogo aberto aos assistentes de IA pelo canal Agentic do Shopify, e respostas às perguntas frequentes em cada produto.",
-      "metrica": "Visitas e encomendas vindas de assistentes de IA, medidas a partir de março.",
+      "metrica": "Visitas e encomendas vindas de assistentes de IA, medidas a partir de abril.",
       "entregas": [
         {
           "id": "A",
-          "nome": "Site preparado para IA",
+          "nome": "Otimização do site para IA",
           "curto": "IA",
           "inicio": "2027-01-04",
-          "fim": "2027-02-19",
+          "fim": "2027-02-26",
           "cliente": "Rever materiais, dimensões e cuidados de cada produto numa folha que preparamos.",
           "passos": [
             {
               "tipo": "reuniao",
-              "data": "2027-02-24",
+              "data": "2027-03-10",
               "nome": "Apresentação",
               "feito": false
             },
             {
               "tipo": "aprovacao",
-              "data": "2027-02-26",
+              "data": "2027-03-12",
               "nome": "Aprovação por escrito",
               "feito": false
             },
             {
               "tipo": "noar",
-              "data": "2027-03-01",
+              "data": "2027-03-15",
               "nome": "No ar",
               "feito": false
             }
@@ -77,24 +77,24 @@
           "nome": "Flows de email",
           "curto": "Flows",
           "inicio": "2027-01-11",
-          "fim": "2027-02-26",
+          "fim": "2027-03-26",
           "cliente": "Rever os textos.",
           "passos": [
             {
               "tipo": "reuniao",
-              "data": "2027-03-10",
+              "data": "2027-04-14",
               "nome": "Apresentação",
               "feito": false
             },
             {
               "tipo": "aprovacao",
-              "data": "2027-03-12",
+              "data": "2027-04-16",
               "nome": "Aprovação por escrito",
               "feito": false
             },
             {
               "tipo": "noar",
-              "data": "2027-03-15",
+              "data": "2027-04-19",
               "nome": "Ativos",
               "feito": false
             }
@@ -105,18 +105,18 @@
           "nome": "Campanhas do 4.º trimestre",
           "curto": "Q4",
           "inicio": "2027-08-30",
-          "fim": "2027-09-24",
+          "fim": "2027-10-15",
           "cliente": "Ofertas e stock para o Natal.",
           "passos": [
             {
               "tipo": "reuniao",
-              "data": "2027-09-29",
+              "data": "2027-10-20",
               "nome": "Apresentação",
               "feito": false
             },
             {
               "tipo": "aprovacao",
-              "data": "2027-10-01",
+              "data": "2027-10-22",
               "nome": "Aprovação por escrito",
               "feito": false
             },
@@ -142,76 +142,9 @@
           "id": "A",
           "nome": "Homepage",
           "curto": "Homepage",
-          "inicio": "2027-02-22",
-          "fim": "2027-04-02",
+          "inicio": "2027-03-01",
+          "fim": "2027-04-23",
           "cliente": "Fotografia e textos.",
-          "passos": [
-            {
-              "tipo": "reuniao",
-              "data": "2027-04-07",
-              "nome": "Apresentação",
-              "feito": false
-            },
-            {
-              "tipo": "aprovacao",
-              "data": "2027-04-09",
-              "nome": "Aprovação por escrito",
-              "feito": false
-            },
-            {
-              "tipo": "noar",
-              "data": "2027-04-12",
-              "nome": "No ar",
-              "feito": false
-            }
-          ]
-        },
-        {
-          "id": "B",
-          "nome": "Página editorial flexível",
-          "curto": "Editorial",
-          "inicio": "2027-08-23",
-          "fim": "2027-10-01",
-          "nota": "Os mesmos módulos montam um artigo longo, uma campanha, uma história de coleção ou uma página B2B.",
-          "cliente": "Texto e fotografia da primeira página.",
-          "passos": [
-            {
-              "tipo": "reuniao",
-              "data": "2027-10-06",
-              "nome": "Apresentação",
-              "feito": false
-            },
-            {
-              "tipo": "aprovacao",
-              "data": "2027-10-08",
-              "nome": "Aprovação por escrito",
-              "feito": false
-            },
-            {
-              "tipo": "noar",
-              "data": "2027-10-11",
-              "nome": "No ar",
-              "feito": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "n": "04",
-      "nome": "Vender na moeda de quem compra",
-      "tese": "Os clientes de fora veem preços em euros e pagam as taxas à chegada, e por isso compram menos.",
-      "dado": "EUA, França e Alemanha perderam €31,5K entre março e julho de 2026. Só os EUA perderam €18K.",
-      "solucao": "Preços em USD, GBP e CHF com as taxas aduaneiras pagas pela Burel. Seletor de país e moeda redesenhado e página de línguas.",
-      "metrica": "Encomendas dos EUA, Reino Unido e Suíça +20% face a 2026.",
-      "entregas": [
-        {
-          "id": "A",
-          "nome": "Preços locais, país e línguas",
-          "curto": "Moeda",
-          "inicio": "2027-04-05",
-          "fim": "2027-04-30",
-          "cliente": "Preços por mercado e custo das taxas.",
           "passos": [
             {
               "tipo": "reuniao",
@@ -232,6 +165,73 @@
               "feito": false
             }
           ]
+        },
+        {
+          "id": "B",
+          "nome": "Página editorial flexível",
+          "curto": "Editorial",
+          "inicio": "2027-06-28",
+          "fim": "2027-09-17",
+          "nota": "Os mesmos módulos montam um artigo longo, uma campanha, uma história de coleção ou uma página B2B.",
+          "cliente": "Texto e fotografia da primeira página.",
+          "passos": [
+            {
+              "tipo": "reuniao",
+              "data": "2027-09-29",
+              "nome": "Apresentação",
+              "feito": false
+            },
+            {
+              "tipo": "aprovacao",
+              "data": "2027-10-01",
+              "nome": "Aprovação por escrito",
+              "feito": false
+            },
+            {
+              "tipo": "noar",
+              "data": "2027-10-04",
+              "nome": "No ar",
+              "feito": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "04",
+      "nome": "Vender na moeda de quem compra",
+      "tese": "Os clientes de fora veem preços em euros e pagam as taxas à chegada, e por isso compram menos.",
+      "dado": "EUA, França e Alemanha perderam €31,5K entre março e julho de 2026. Só os EUA perderam €18K.",
+      "solucao": "Preços em USD, GBP e CHF com as taxas aduaneiras pagas pela Burel. Seletor de país e moeda redesenhado e página de línguas.",
+      "metrica": "Encomendas dos EUA, Reino Unido e Suíça +20% face a 2026.",
+      "entregas": [
+        {
+          "id": "A",
+          "nome": "Preços locais, país e línguas",
+          "curto": "Moeda",
+          "inicio": "2027-03-15",
+          "fim": "2027-05-07",
+          "cliente": "Preços por mercado e custo das taxas.",
+          "passos": [
+            {
+              "tipo": "reuniao",
+              "data": "2027-05-19",
+              "nome": "Apresentação",
+              "feito": false
+            },
+            {
+              "tipo": "aprovacao",
+              "data": "2027-05-21",
+              "nome": "Aprovação por escrito",
+              "feito": false
+            },
+            {
+              "tipo": "noar",
+              "data": "2027-05-24",
+              "nome": "No ar",
+              "feito": false
+            }
+          ]
         }
       ]
     },
@@ -248,24 +248,24 @@
           "nome": "Categoria e pesquisa preditiva",
           "curto": "Categoria",
           "inicio": "2027-05-03",
-          "fim": "2027-06-11",
+          "fim": "2027-06-25",
           "cliente": "Sem tarefas.",
           "passos": [
             {
               "tipo": "reuniao",
-              "data": "2027-06-16",
+              "data": "2027-07-07",
               "nome": "Apresentação",
               "feito": false
             },
             {
               "tipo": "aprovacao",
-              "data": "2027-06-18",
+              "data": "2027-07-09",
               "nome": "Aprovação por escrito",
               "feito": false
             },
             {
               "tipo": "noar",
-              "data": "2027-06-21",
+              "data": "2027-07-12",
               "nome": "No ar",
               "feito": false
             }
@@ -278,82 +278,83 @@
       "nome": "Mais peças por encomenda",
       "tese": "As encomendas levam menos peças porque o site nunca sugere o que combina com a manta.",
       "dado": "1,89 artigos por encomenda em 2026, contra 2,05 em 2025. O AOV desceu de €241 para €224.",
-      "solucao": "Pré-checkout que sugere almofadas com desconto quando o cesto leva uma manta, testado A/B. Configurador de pares manta e almofadas.",
+      "solucao": "Pré-checkout que sugere almofadas com desconto quando o cesto leva uma manta, testado A/B. Configurador de pares com sugestão por foto: a IA lê o espaço do cliente e propõe a manta e as almofadas.",
       "metrica": "2,05 artigos por encomenda e AOV de €235.",
       "entregas": [
         {
           "id": "A",
           "nome": "Pré-checkout com almofadas",
           "curto": "Upsell",
-          "inicio": "2027-06-14",
+          "inicio": "2027-05-17",
           "fim": "2027-07-09",
           "teste": {
-            "inicio": "2027-07-19",
-            "fim": "2027-08-27",
+            "inicio": "2027-07-26",
+            "fim": "2027-09-17",
             "nome": "Teste A/B"
           },
           "cliente": "Pares manta e almofada e valor do desconto.",
           "passos": [
             {
               "tipo": "reuniao",
-              "data": "2027-07-14",
+              "data": "2027-07-21",
               "nome": "Apresentação",
               "feito": false
             },
             {
               "tipo": "aprovacao",
-              "data": "2027-07-16",
+              "data": "2027-07-23",
               "nome": "Aprovação por escrito",
               "feito": false
             },
             {
               "tipo": "teste",
-              "data": "2027-07-19",
+              "data": "2027-07-26",
               "nome": "Arranque do teste A/B",
               "feito": false
             },
             {
               "tipo": "decisao",
-              "data": "2027-09-03",
+              "data": "2027-09-24",
               "nome": "Resultado por escrito",
               "feito": false
             },
             {
               "tipo": "noar",
-              "data": "2027-09-06",
+              "data": "2027-09-27",
               "nome": "Versão vencedora no ar",
-              "feito": false,
-              "semFlag": true
+              "semFlag": true,
+              "feito": false
             }
           ]
         },
         {
           "id": "B",
-          "nome": "Configurador de pares",
-          "curto": "Pares",
+          "nome": "Configurador com sugestão por foto",
+          "curto": "Configurador",
           "inicio": "2027-07-12",
-          "fim": "2027-08-06",
-          "cliente": "Combinações recomendadas e fotografia.",
+          "fim": "2027-09-17",
+          "cliente": "Combinações recomendadas e fotografia dos pares.",
           "passos": [
             {
               "tipo": "reuniao",
-              "data": "2027-08-25",
+              "data": "2027-10-06",
               "nome": "Apresentação",
               "feito": false
             },
             {
               "tipo": "aprovacao",
-              "data": "2027-08-27",
+              "data": "2027-10-08",
               "nome": "Aprovação por escrito",
               "feito": false
             },
             {
               "tipo": "noar",
-              "data": "2027-08-30",
+              "data": "2027-10-11",
               "nome": "No ar",
               "feito": false
             }
-          ]
+          ],
+          "nota": "O cliente carrega uma foto do espaço e a IA sugere a manta e as almofadas que combinam. Também pode escolher o par à mão."
         }
       ]
     }
