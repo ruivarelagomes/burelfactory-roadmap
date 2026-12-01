@@ -137,7 +137,7 @@ footer .fc{display:inline-flex;flex-wrap:wrap;gap:8px 24px}
 @page{size:A4 landscape;margin:12mm}@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.flag i{font-size:10px}.bar{font-size:10px}.side{display:none}main{margin:0}.next{display:none}.band{padding:24px 0}.sep{background:#fff;color:var(--ink);border-top:2px solid var(--ink)}.sep .n{color:var(--red)}.sep p{color:var(--mute)}footer{background:#fff;color:var(--ink);border-top:1px solid var(--ink)}li{break-inside:avoid}.scroll{overflow:visible}.cal{min-width:0}}
 
 .cal{min-width:1400px;grid-template-columns:270px minmax(0,1fr)}.cal .lab div,.cal .tr{height:88px}.cal .tr.mh,.cal .lab .mh{height:48px}.cal .lab div{gap:12px;font-size:15px;line-height:1.25;padding-right:12px}.cal .lab b{font-family:var(--disp);font-weight:400;font-size:24px;line-height:1}
-.bar.ab{background:var(--pink);color:var(--ink)}
+.bar.ab{background:var(--pink);color:transparent;top:22px;height:6px}
 .knot.r{background:var(--ink);top:72px;width:12px;height:12px;margin-left:-6px}
 .flag{height:62px}.flag i{font-size:12px}.bar{font-size:12px}
 .sw.p{background:var(--pink)}.sw.d{width:12px;height:12px;border-radius:50%;background:var(--ink)}
@@ -160,7 +160,7 @@ footer .fc{display:inline-flex;flex-wrap:wrap;gap:8px 24px}
     <div class="in hero">
       <div>
         <h1 class="disp">Calendário<br>do projeto</h1>
-        <p class="sub">Loja online 2027: cinco teses, cada uma com a solução e a data em que fica pronta</p>
+        <p class="sub">Loja online 2027: seis teses, cada uma com a solução e a data em que fica pronta</p>
       </div>
       <div class="next" id="next" aria-live="polite"></div>
     </div>
@@ -168,12 +168,12 @@ footer .fc{display:inline-flex;flex-wrap:wrap;gap:8px 24px}
 
   <section class="band" style="padding-top:0">
     <div class="in">
-      <div class="head"><h2>Visão geral</h2><small>Uma reunião por mês · Categoria no ar a 17 mai · Homepage a 11 out</small></div>
+      <div class="head"><h2>Visão geral</h2><small>Site preparado para IA a 1 mar · Homepage a 12 abr · Categoria a 21 jun</small></div>
       <div class="scroll"><div class="cal" id="cal"></div></div>
       <div class="key">
         <span><i class="sw"></i>Construção</span>
         <span><i class="sw p"></i>Teste A/B</span>
-        <span><i class="sw d"></i>Reunião</span>
+        <span><i class="sw d"></i>Apresentação</span>
         <span><i class="sw h"></i>Estúdio fechado ou pausa</span>
         <span><em class="st ok">✓ Feito</em></span>
         <span><em class="st late">Em atraso</em></span>
@@ -194,10 +194,10 @@ footer .fc{display:inline-flex;flex-wrap:wrap;gap:8px 24px}
     <div class="in">
       <div class="head"><h2>Como funciona</h2></div>
       <ul class="rules">
-        <li><b>1</b>Cada solução é apresentada numa reunião, à quarta, com um só tema. O feedback é dado no fim e a aprovação segue por escrito até à data indicada.</li>
-        <li><b>2</b>A demo é à segunda seguinte ao fim da construção, com feedback até quinta.</li>
+        <li><b>1</b>Uma apresentação por entrega, à quarta, quando já há uma versão a funcionar. O feedback é dado no fim e a aprovação segue por escrito em dois dias.</li>
+        <li><b>2</b>Não há demos intermédias. O progresso fica na atualização escrita de sexta.</li>
         <li><b>3</b>Cada tese é medida depois de estar no ar. Se a métrica não mexer, a tese é revista antes de se construir mais.</li>
-        <li><b>4</b>Atrasos no feedback ou no conteúdo deslocam as datas seguintes na mesma medida.</li>
+        <li><b>4</b>Atrasos na aprovação ou no conteúdo deslocam as datas seguintes na mesma medida.</li>
       </ul>
     </div>
   </section>
@@ -252,7 +252,7 @@ footer .fc{display:inline-flex;flex-wrap:wrap;gap:8px 24px}
         if (e.teste) h += `<span class="bar ab" style="left:calc(${X(e.teste.inicio)}% + 2px);width:calc(${W(e.teste.inicio, e.teste.fim)}% - 4px)" title="${esc(e.teste.nome)}">A/B</span>`;
         e.passos.forEach(p => {
           if (p.tipo === 'reuniao') h += `<span class="knot r" style="left:${X(p.data)}%" title="${dia(p.data)} ${curto(p.data)} · Reunião · ${esc(e.nome)}"></span>`;
-          if (p.tipo === 'noar') h += `<span class="flag${X(p.data) > 82 ? ' end' : ''}" style="left:${X(p.data)}%"><i>${esc(p.flag || p.nome)} · ${curto(p.data)}</i></span>`;
+          if (p.tipo === 'noar' && !p.semFlag) h += `<span class="flag${X(p.data) > 82 ? ' end' : ''}" style="left:${X(p.data)}%"><i>${esc(p.flag || p.nome)} · ${curto(p.data)}</i></span>`;
         });
       });
       return `<div class="tr">${h}</div>`;
