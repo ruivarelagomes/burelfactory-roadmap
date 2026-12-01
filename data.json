@@ -1,5 +1,5 @@
 {
-  "versao": "V9",
+  "versao": "V10",
   "atualizado": "2026-12-01",
   "inicio": "2027-01-01",
   "fim": "2027-12-31",
@@ -32,7 +32,7 @@
       "tese": "Cada vez mais clientes perguntam a um assistente de IA antes de pesquisar. A Burel aparece pouco porque os dados dos produtos estão incompletos.",
       "dado": "Na Shopify, o tráfego vindo de IA cresceu 8 vezes e as encomendas 13 vezes no 1.º trimestre de 2026. A Burel tem €33K em vendas de produtos sem tipo de produto.",
       "solucao": "Dados de produto completos (tipo, material, dimensões, cuidados), dados estruturados em todas as páginas, elegibilidade confirmada no Shopify Catalog e no canal Agentic (ChatGPT, Copilot, Gemini), e respostas às perguntas frequentes em cada produto.",
-      "metrica": "Visitas e encomendas vindas de assistentes de IA, medidas a partir de abril.",
+      "metrica": "Visitas e encomendas vindas de assistentes de IA. O ponto de partida é medido em março.",
       "entregas": [
         {
           "id": "A",
@@ -88,7 +88,7 @@
       "tese": "Os clientes não voltam porque, depois da primeira compra, a Burel quase não fala com eles.",
       "dado": "Receita de clientes recorrentes -13% em 2026. Só um email automático está ativo.",
       "solucao": "A Casulo monta, mantém e otimiza os flows no Klaviyo (checkout abandonado, boas-vindas, pós-compra, winback). A Burel aprova uma vez a voz da marca e os limites de desconto; dentro disso, a Casulo testa e muda sem reunião.",
-      "metrica": "Receita de clientes recorrentes +50%. Um teste por mês, com relatório mensal de uma página.",
+      "metrica": "Receita de clientes recorrentes (€42,8K em 2026, até 17 nov) e receita dos flows. Relatório mensal.",
       "entregas": [
         {
           "id": "A",
@@ -172,7 +172,7 @@
       "tese": "Os clientes de fora veem preços em euros e pagam as taxas à chegada, e por isso compram menos.",
       "dado": "EUA, França e Alemanha perderam €31,5K entre março e julho de 2026. Só os EUA perderam €18K.",
       "solucao": "Preços em USD, GBP e CHF com as taxas aduaneiras pagas pela Burel. Seletor de país e moeda redesenhado e página de línguas.",
-      "metrica": "Encomendas dos EUA, Reino Unido e Suíça +20% face a 2026.",
+      "metrica": "Encomendas dos EUA, Reino Unido e Suíça, face ao mesmo período de 2026.",
       "entregas": [
         {
           "id": "A",
@@ -210,7 +210,7 @@
       "tese": "A homepage PT não explica a Burel nem leva ao produto, e cada história nova obriga a uma página feita à medida.",
       "dado": "A homepage PT recebe 74K sessões e converte 0,23%, contra 0,42% em /en.",
       "solucao": "Homepage nova. Página editorial flexível, feita de módulos, que serve histórias da marca, campanhas, coleções e B2B sem desenvolvimento novo.",
-      "metrica": "Adições ao carrinho a partir da homepage PT +20%.",
+      "metrica": "Adições ao carrinho a partir da homepage PT (hoje converte 0,23%).",
       "entregas": [
         {
           "id": "A",
@@ -277,7 +277,7 @@
       "tese": "Quem chega a uma coleção não consegue filtrar nem pesquisar, e sai sem adicionar ao cesto.",
       "dado": "As coleções Casa e Vestuário convertem metade das coleções de mantas.",
       "solucao": "Nova página de categoria com filtros de cor, material, dimensão e preço, e pesquisa preditiva. Usa os dados de produto completos na tese 01.",
-      "metrica": "Adições ao carrinho nas coleções +15%.",
+      "metrica": "Adições ao carrinho nas coleções, face ao mesmo período de 2026.",
       "entregas": [
         {
           "id": "A",
@@ -315,7 +315,7 @@
       "tese": "As encomendas levam menos peças porque o site nunca sugere o que combina com a manta.",
       "dado": "1,89 artigos por encomenda em 2026, contra 2,05 em 2025. O AOV desceu de €241 para €224.",
       "solucao": "Pré-checkout que sugere almofadas com desconto quando o cesto leva uma manta, testado A/B. Configurador de pares com sugestão por foto: a IA lê o espaço do cliente e propõe a manta e as almofadas.",
-      "metrica": "2,05 artigos por encomenda e AOV de €235.",
+      "metrica": "Artigos por encomenda (1,89 em 2026) e AOV (€224 em 2026).",
       "entregas": [
         {
           "id": "A",
