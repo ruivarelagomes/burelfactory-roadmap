@@ -293,14 +293,14 @@
     {
       "n": "06",
       "nome": "Mais peças por encomenda",
-      "tese": "As encomendas levam menos peças porque o site nunca sugere o que combina com a manta.",
+      "tese": "As encomendas levam menos peças porque o site nunca sugere o que combina com o que já está no cesto.",
       "dado": "1,89 artigos por encomenda em 2026, contra 2,05 em 2025. O AOV desceu de €241 para €224.",
-      "solucao": "Pré-checkout que sugere almofadas com desconto quando o cesto leva uma manta, testado A/B. Configurador de pares com sugestão por foto: a IA lê o espaço do cliente e propõe a manta e as almofadas.",
+      "solucao": "Pré-checkout que sugere peças complementares com desconto (almofadas para uma manta, um puff para um tapete, um acessório para uma peça de vestuário), testado A/B. Configurador com sugestão por foto: a IA lê o espaço do cliente e propõe mantas, almofadas, tapetes e puffs que combinam.",
       "metrica": "Artigos por encomenda (1,89 em 2026) e AOV (€224 em 2026).",
       "entregas": [
         {
           "id": "A",
-          "nome": "Pré-checkout com almofadas",
+          "nome": "Pré-checkout com peças complementares",
           "curto": "Upsell",
           "inicio": "2027-05-03",
           "fim": "2027-06-18",
@@ -309,7 +309,7 @@
             "fim": "2027-09-10",
             "nome": "Teste A/B"
           },
-          "cliente": "Pares manta e almofada e valor do desconto.",
+          "cliente": "Pares de peças complementares e valor do desconto.",
           "passos": [
             {
               "tipo": "reuniao",
@@ -359,7 +359,7 @@
               "feito": false
             }
           ],
-          "nota": "O cliente carrega uma foto do espaço e a IA sugere a manta e as almofadas que combinam. Também pode escolher o par à mão."
+          "nota": "O cliente carrega uma foto do espaço e a IA sugere mantas, almofadas, tapetes e puffs que combinam. Também pode montar o conjunto à mão."
         },
         {
           "id": "C",
@@ -389,7 +389,7 @@
     {
       "n": "07",
       "nome": "Os hotéis como montra",
-      "tese": "Os hóspedes dos Burel Mountain Hotels dormem com as mantas, mas nada no quarto lhes diz onde as comprar.",
+      "tese": "Os hóspedes dos Burel Mountain Hotels vivem com peças Burel (mantas, almofadas, tapetes, painéis), mas nada no quarto lhes diz onde as comprar.",
       "dado": "Ainda sem dado. O código próprio dos hotéis mede-o a partir do primeiro mês.",
       "solucao": "Cartão com QR em cada quarto, que abre uma página com as peças daquele quarto e um código próprio dos hotéis.",
       "metrica": "Vendas com o código dos hotéis.",
@@ -421,9 +421,9 @@
     {
       "n": "08",
       "nome": "Clientes que colecionam",
-      "tese": "Quem compra uma manta Burel tem razões para voltar (outra cor, outro padrão, um presente), mas nada o recompensa por isso.",
+      "tese": "Quem compra na Burel tem razões para voltar (outra cor, outro padrão, uma peça para outra divisão, um presente), mas nada o recompensa por isso.",
       "dado": "Os clientes recorrentes gastam €566 por cliente, contra €312 dos que compram uma vez. A taxa de recompra é de 13%.",
-      "solucao": "Mostruário Burel: cada encomenda traz uma amostra física de burel, numerada, de um padrão do arquivo, que fica também num álbum digital. Edições limitadas dão amostras raras; completar uma família desbloqueia recompensas de marca em vez de descontos. Cada manta traz um QR com o seu passaporte digital (origem da lã, fábrica, cuidados) que a regista no álbum.",
+      "solucao": "Mostruário Burel: cada encomenda traz uma amostra física de burel, numerada, de um padrão do arquivo, que fica também num álbum digital. Edições limitadas dão amostras raras; completar uma família desbloqueia recompensas de marca em vez de descontos. Cada peça traz um QR com o seu passaporte digital (origem da lã, fábrica, cuidados) que a regista no álbum.",
       "metrica": "Taxa de recompra (13% hoje) e número de membros.",
       "entregas": [
         {
@@ -432,7 +432,7 @@
           "curto": "Mostruário",
           "inicio": "2027-05-03",
           "fim": "2027-06-25",
-          "nota": "Uma amostra numerada por encomenda. Completar uma família de padrões (por exemplo, Vintage 1956, 1968, 1974 e 1975) desbloqueia recompensas: etiqueta personalizada, acesso antecipado às edições do arquivo, renovação de mantas, visita à fábrica, vantagens nos hotéis.",
+          "nota": "Uma amostra numerada por encomenda. Completar uma família de padrões (por exemplo, Vintage 1956, 1968, 1974 e 1975) desbloqueia recompensas: etiqueta personalizada, acesso antecipado às edições do arquivo, renovação de peças, visita à fábrica, vantagens nos hotéis.",
           "cliente": "Retalhos para as amostras e as recompensas que a fábrica consegue cumprir.",
           "passos": [
             {
@@ -451,8 +451,8 @@
         },
         {
           "id": "B",
-          "nome": "Passaporte digital em cada manta (QR)",
-          "curto": "QR manta",
+          "nome": "Passaporte digital em cada peça (QR)",
+          "curto": "QR peças",
           "inicio": "2027-09-27",
           "fim": "2027-10-15",
           "nota": "O QR na etiqueta abre a história da peça e regista-a no álbum do Mostruário. Prepara o passaporte digital de produto da UE para têxteis.",
