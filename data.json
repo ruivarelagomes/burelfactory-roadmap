@@ -1,5 +1,5 @@
 {
-  "versao": "V5",
+  "versao": "V6",
   "atualizado": "2026-12-01",
   "inicio": "2027-01-01",
   "fim": "2027-12-31",
@@ -18,7 +18,7 @@
   "emAberto": [
     {
       "tema": "Taxas aduaneiras",
-      "nota": "Custo estimado por mercado (EUA, Reino Unido, Suíça) e se o preço local o absorve. Afeta a tese 04."
+      "nota": "Custo estimado por mercado (EUA, Reino Unido, Suíça) e se o preço local o absorve. Afeta a tese 03."
     },
     {
       "tema": "Desconto das almofadas",
@@ -132,19 +132,19 @@
     },
     {
       "n": "03",
-      "nome": "Contar a história",
-      "tese": "A homepage PT não explica a Burel nem leva ao produto, e cada história nova obriga a uma página feita à medida.",
-      "dado": "A homepage PT recebe 74K sessões e converte 0,23%, contra 0,42% em /en.",
-      "solucao": "Homepage nova. Página editorial flexível, feita de módulos, que serve histórias da marca, campanhas, coleções e B2B sem desenvolvimento novo.",
-      "metrica": "Adições ao carrinho a partir da homepage PT +20%.",
+      "nome": "Vender na moeda de quem compra",
+      "tese": "Os clientes de fora veem preços em euros e pagam as taxas à chegada, e por isso compram menos.",
+      "dado": "EUA, França e Alemanha perderam €31,5K entre março e julho de 2026. Só os EUA perderam €18K.",
+      "solucao": "Preços em USD, GBP e CHF com as taxas aduaneiras pagas pela Burel. Seletor de país e moeda redesenhado e página de línguas.",
+      "metrica": "Encomendas dos EUA, Reino Unido e Suíça +20% face a 2026.",
       "entregas": [
         {
           "id": "A",
-          "nome": "Homepage",
-          "curto": "Homepage",
+          "nome": "Preços locais, país e línguas",
+          "curto": "Moeda",
           "inicio": "2027-03-01",
           "fim": "2027-04-23",
-          "cliente": "Fotografia e textos.",
+          "cliente": "Preços por mercado e custo das taxas.",
           "passos": [
             {
               "tipo": "reuniao",
@@ -165,12 +165,50 @@
               "feito": false
             }
           ]
+        }
+      ]
+    },
+    {
+      "n": "04",
+      "nome": "Contar a história",
+      "tese": "A homepage PT não explica a Burel nem leva ao produto, e cada história nova obriga a uma página feita à medida.",
+      "dado": "A homepage PT recebe 74K sessões e converte 0,23%, contra 0,42% em /en.",
+      "solucao": "Homepage nova. Página editorial flexível, feita de módulos, que serve histórias da marca, campanhas, coleções e B2B sem desenvolvimento novo.",
+      "metrica": "Adições ao carrinho a partir da homepage PT +20%.",
+      "entregas": [
+        {
+          "id": "A",
+          "nome": "Homepage",
+          "curto": "Homepage",
+          "inicio": "2027-03-15",
+          "fim": "2027-05-07",
+          "cliente": "Fotografia e textos.",
+          "passos": [
+            {
+              "tipo": "reuniao",
+              "data": "2027-05-19",
+              "nome": "Apresentação",
+              "feito": false
+            },
+            {
+              "tipo": "aprovacao",
+              "data": "2027-05-21",
+              "nome": "Aprovação por escrito",
+              "feito": false
+            },
+            {
+              "tipo": "noar",
+              "data": "2027-05-24",
+              "nome": "No ar",
+              "feito": false
+            }
+          ]
         },
         {
           "id": "B",
           "nome": "Página editorial flexível",
           "curto": "Editorial",
-          "inicio": "2027-06-28",
+          "inicio": "2027-07-05",
           "fim": "2027-09-17",
           "nota": "Os mesmos módulos montam um artigo longo, uma campanha, uma história de coleção ou uma página B2B.",
           "cliente": "Texto e fotografia da primeira página.",
@@ -198,44 +236,6 @@
       ]
     },
     {
-      "n": "04",
-      "nome": "Vender na moeda de quem compra",
-      "tese": "Os clientes de fora veem preços em euros e pagam as taxas à chegada, e por isso compram menos.",
-      "dado": "EUA, França e Alemanha perderam €31,5K entre março e julho de 2026. Só os EUA perderam €18K.",
-      "solucao": "Preços em USD, GBP e CHF com as taxas aduaneiras pagas pela Burel. Seletor de país e moeda redesenhado e página de línguas.",
-      "metrica": "Encomendas dos EUA, Reino Unido e Suíça +20% face a 2026.",
-      "entregas": [
-        {
-          "id": "A",
-          "nome": "Preços locais, país e línguas",
-          "curto": "Moeda",
-          "inicio": "2027-03-15",
-          "fim": "2027-05-07",
-          "cliente": "Preços por mercado e custo das taxas.",
-          "passos": [
-            {
-              "tipo": "reuniao",
-              "data": "2027-05-19",
-              "nome": "Apresentação",
-              "feito": false
-            },
-            {
-              "tipo": "aprovacao",
-              "data": "2027-05-21",
-              "nome": "Aprovação por escrito",
-              "feito": false
-            },
-            {
-              "tipo": "noar",
-              "data": "2027-05-24",
-              "nome": "No ar",
-              "feito": false
-            }
-          ]
-        }
-      ]
-    },
-    {
       "n": "05",
       "nome": "Encontrar o produto certo",
       "tese": "Quem chega a uma coleção não consegue filtrar nem pesquisar, e sai sem adicionar ao cesto.",
@@ -247,25 +247,25 @@
           "id": "A",
           "nome": "Categoria e pesquisa preditiva",
           "curto": "Categoria",
-          "inicio": "2027-05-03",
-          "fim": "2027-06-25",
+          "inicio": "2027-05-10",
+          "fim": "2027-07-02",
           "cliente": "Sem tarefas.",
           "passos": [
             {
               "tipo": "reuniao",
-              "data": "2027-07-07",
+              "data": "2027-07-21",
               "nome": "Apresentação",
               "feito": false
             },
             {
               "tipo": "aprovacao",
-              "data": "2027-07-09",
+              "data": "2027-07-23",
               "nome": "Aprovação por escrito",
               "feito": false
             },
             {
               "tipo": "noar",
-              "data": "2027-07-12",
+              "data": "2027-07-26",
               "nome": "No ar",
               "feito": false
             }
@@ -285,42 +285,42 @@
           "id": "A",
           "nome": "Pré-checkout com almofadas",
           "curto": "Upsell",
-          "inicio": "2027-05-17",
-          "fim": "2027-07-09",
+          "inicio": "2027-05-03",
+          "fim": "2027-06-18",
           "teste": {
-            "inicio": "2027-07-26",
-            "fim": "2027-09-17",
+            "inicio": "2027-07-05",
+            "fim": "2027-09-10",
             "nome": "Teste A/B"
           },
           "cliente": "Pares manta e almofada e valor do desconto.",
           "passos": [
             {
               "tipo": "reuniao",
-              "data": "2027-07-21",
+              "data": "2027-06-30",
               "nome": "Apresentação",
               "feito": false
             },
             {
               "tipo": "aprovacao",
-              "data": "2027-07-23",
+              "data": "2027-07-02",
               "nome": "Aprovação por escrito",
               "feito": false
             },
             {
               "tipo": "teste",
-              "data": "2027-07-26",
+              "data": "2027-07-05",
               "nome": "Arranque do teste A/B",
               "feito": false
             },
             {
               "tipo": "decisao",
-              "data": "2027-09-24",
+              "data": "2027-09-17",
               "nome": "Resultado por escrito",
               "feito": false
             },
             {
               "tipo": "noar",
-              "data": "2027-09-27",
+              "data": "2027-09-20",
               "nome": "Versão vencedora no ar",
               "semFlag": true,
               "feito": false
@@ -331,7 +331,7 @@
           "id": "B",
           "nome": "Configurador com sugestão por foto",
           "curto": "Configurador",
-          "inicio": "2027-07-12",
+          "inicio": "2027-06-28",
           "fim": "2027-09-17",
           "cliente": "Combinações recomendadas e fotografia dos pares.",
           "passos": [
