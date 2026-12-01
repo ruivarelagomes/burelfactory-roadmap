@@ -161,6 +161,16 @@ footer .fc{display:inline-flex;flex-wrap:wrap;gap:8px 24px}
 .fzn .sim em{background:var(--red);color:#fff}.fzn .parcial em{background:var(--pink)}.fzn .nao em{border:1px solid var(--ink)}
 .sw.l{height:2px;border-radius:0;background:var(--ink)}.sw.g{height:2px;border-radius:0;background:#9a9a9a}.sw.dl{height:0;border-radius:0;border-top:2px dashed var(--ink);background:none}
 @media(max-width:760px){.fz div{font-size:0;height:24px}.fzn li{grid-template-columns:minmax(0,1fr);gap:6px}.rx{height:280px}}
+
+.mk{margin-top:48px}.mk h3{font-size:24px;font-weight:400;margin:0 0 4px}.mk>p{color:var(--mute);margin:0 0 16px}
+.mkg{display:grid;grid-template-columns:150px minmax(0,1fr);border-top:1px solid var(--rule)}
+.mkg .l{padding:14px 0;border-bottom:1px solid var(--rule);font-size:16px}.mkg .l span{display:block;font-size:13px;color:var(--mute)}
+.mkg .r{position:relative;border-bottom:1px solid var(--rule);background:repeating-linear-gradient(90deg,transparent 0 calc(100%/12 - 1px),var(--rule) calc(100%/12 - 1px) calc(100%/12))}
+.mkg .r span{position:absolute;top:14px;height:28px;border-radius:100px;font-size:12px;display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 6px}
+.mkg .r .sim{background:var(--red);color:#fff}.mkg .r .parcial{background:var(--pink);color:var(--ink)}
+.mkm{display:grid;grid-template-columns:150px repeat(12,minmax(0,1fr));font-size:13px;color:var(--mute);margin-top:6px}.mkm span{text-align:center}
+.mkl{columns:2;column-gap:32px;margin-top:20px;font-size:15px}.mkl p{margin:0 0 10px;break-inside:avoid}.mkl b{font-weight:500}
+@media(max-width:760px){.mkg{grid-template-columns:90px minmax(0,1fr)}.mkm{grid-template-columns:90px repeat(12,minmax(0,1fr))}.mkm span{font-size:10px}.mkg .r span{font-size:0}.mkl{columns:1}}
 </style>
 </head>
 <body>
@@ -174,7 +184,7 @@ footer .fc{display:inline-flex;flex-wrap:wrap;gap:8px 24px}
     <div class="in hero">
       <div>
         <h1 class="disp">Calendário<br>do projeto</h1>
-        <p class="sub">Loja online 2027: oito teses, cada uma com a solução e a data em que fica pronta</p>
+        <p class="sub"><b style="font-weight:500">Tema de 2027: fazer menos, mas melhor.</b><br>Oito teses para a loja online, cada uma com a solução e a data em que fica pronta.</p>
       </div>
       <div class="next" id="next" aria-live="polite"></div>
     </div>
@@ -212,6 +222,7 @@ footer .fc{display:inline-flex;flex-wrap:wrap;gap:8px 24px}
     <div class="key"><span><i class="sw"></i>Meta 2027</span><span><i class="sw g"></i>2024</span><span><i class="sw l"></i>2025</span><span><i class="sw dl"></i>2026</span></div>
     <div class="fz" id="fz"></div><div class="fzm" id="fzm"></div>
     <ul class="fzn" id="fzn"></ul>
+    <div class="mk" id="mk" hidden><h3>Quando investir em cada mercado</h3><p>Janelas de media paga e campanhas em 2027. Vermelho: investir forte. Rosa: investir pouco. A Burel não faz saldos nem descontos de Black Friday: nessas semanas, a narrativa são as peças de arquivo.</p><div class="mkg" id="mkg"></div><div class="mkm" id="mkm"></div><div class="mkl" id="mkl"></div></div>
     <p class="small" id="rxf" style="margin-top:16px;font-size:13px;color:var(--mute)"></p>
   </div></section>
 
@@ -319,6 +330,7 @@ footer .fc{display:inline-flex;flex-wrap:wrap;gap:8px 24px}
       const el = document.getElementById('rx');
       const draw = () => {
         const Wd = el.clientWidth, Hd = el.clientHeight, pl = 44, pb = 28, pt = 16;
+        if (Wd < 200) return;
         const max = Math.max(...MM.map(r => Math.max(r.meta, r.y2024 || 0, r.y2025 || 0, r.y2026 || 0))) * 1.08;
         const bw = (Wd - pl) / 12, Y = v => pt + (Hd - pt - pb) * (1 - v / max), cx = i => pl + bw * i + bw / 2;
         let g = '';
@@ -339,6 +351,15 @@ footer .fc{display:inline-flex;flex-wrap:wrap;gap:8px 24px}
       document.getElementById('fzm').innerHTML = MM.map(r => `<span>${r.m}</span>`).join('');
       const lab = { sim: 'Investir', parcial: 'Investir pouco', nao: 'Não investir' };
       document.getElementById('fzn').innerHTML = F.map(f => `<li class="${f.investir}"><b>${esc(f.nome)}</b><em>${lab[f.investir]}</em><span>${esc(MM[f.de - 1].m)}${f.ate > f.de ? '–' + esc(MM[f.ate - 1].m) : ''} · ${esc(f.nota)}</span></li>`).join('');
+
+      if (R.mercados) {
+        const y0 = Date.UTC(2027, 0, 1), y1 = Date.UTC(2028, 0, 1), P = t => (d(t).getTime() - y0) / (y1 - y0) * 100;
+        const L = { sim: 'investir forte', parcial: 'investir pouco' };
+        document.getElementById('mk').hidden = false;
+        document.getElementById('mkg').innerHTML = R.mercados.map(m => `<div class="l">${esc(m.nome)}<span>${esc(m.peso)} das vendas</span></div><div class="r">${m.janelas.map(j => `<span class="${j.forca}" style="left:${P(j.de)}%;width:calc(${P(j.ate) - P(j.de) + 100 / 365}% - 2px)" title="${esc(j.nome)} · ${curto(j.de)} a ${curto(j.ate)}">${P(j.ate) - P(j.de) > 7 ? esc(j.nome) : ''}</span>`).join('')}</div>`).join('');
+        document.getElementById('mkm').innerHTML = '<span></span>' + MM.map(r => `<span>${r.m}</span>`).join('');
+        document.getElementById('mkl').innerHTML = R.mercados.map(m => `<p><b>${esc(m.nome)}</b> · ${m.janelas.map(j => `${esc(j.nome)}, ${curto(j.de)}–${curto(j.ate)}, ${L[j.forca]}${j.nota ? ' (' + esc(j.nota.charAt(0).toLowerCase() + j.nota.slice(1)) + ')' : ''}`).join(' · ')}</p>`).join('');
+      }
     }
   };
 
