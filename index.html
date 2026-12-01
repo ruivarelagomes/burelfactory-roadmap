@@ -147,6 +147,20 @@ footer .fc{display:inline-flex;flex-wrap:wrap;gap:8px 24px}
 .th .m p{color:var(--red);font-weight:400}
 .sp li{grid-template-columns:150px minmax(0,1fr) minmax(0,1fr) minmax(0,260px)}
 @media(max-width:760px){.th{grid-template-columns:minmax(0,1fr)}.cal{grid-template-columns:150px minmax(0,1fr);min-width:1200px}.cal .lab div{font-size:13px;padding-left:12px}}
+
+.rx{position:relative;height:340px;margin-top:8px}.rx svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.rx .t{font:12px Heebo,sans-serif;fill:var(--mute)}.rx .v{font:500 12px Heebo,sans-serif;fill:var(--ink)}
+.fz{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:40px}
+.fz div{border-radius:100px;height:40px;display:flex;align-items:center;justify-content:center;font-family:var(--disp);text-transform:uppercase;font-size:22px;line-height:1;letter-spacing:.02em}
+.fz .sim{background:var(--red);color:#fff}.fz .parcial{background:var(--pink);color:var(--ink)}.fz .nao{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.fzm{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:8px;font-size:13px;color:var(--mute);text-align:center}
+.fzn{list-style:none;margin:24px 0 0;padding:0;border-top:1px solid var(--rule)}
+.fzn li{display:grid;grid-template-columns:200px 120px minmax(0,1fr);gap:24px;padding:16px 0;border-bottom:1px solid var(--rule);font-size:17px;font-weight:300}
+.fzn b{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:28px;line-height:1}
+.fzn em{font-style:normal;font-size:13px;font-weight:500;align-self:start;justify-self:start;border-radius:100px;padding:2px 10px}
+.fzn .sim em{background:var(--red);color:#fff}.fzn .parcial em{background:var(--pink)}.fzn .nao em{border:1px solid var(--ink)}
+.sw.l{height:2px;border-radius:0;background:var(--ink)}.sw.g{height:2px;border-radius:0;background:#9a9a9a}.sw.dl{height:0;border-radius:0;border-top:2px dashed var(--ink);background:none}
+@media(max-width:760px){.fz div{font-size:0;height:24px}.fzn li{grid-template-columns:minmax(0,1fr);gap:6px}.rx{height:280px}}
 </style>
 </head>
 <body>
@@ -190,6 +204,16 @@ footer .fc{display:inline-flex;flex-wrap:wrap;gap:8px 24px}
   </section>
 
   <div id="teses"></div>
+
+  <section class="band sep"><div class="in"><span class="disp n">Ano</span><div><h2>Radiografia do ano</h2><p>Como se vendem as mantas ao longo do ano, o que é preciso em cada mês para chegar aos €500K, e quando vale a pena investir.</p></div></div></section>
+  <section class="band"><div class="in">
+    <div class="head"><h2 id="rxh">Meta de 2027 face aos anos anteriores</h2><small id="rxs"></small></div>
+    <div class="rx" id="rx"></div>
+    <div class="key"><span><i class="sw"></i>Meta 2027</span><span><i class="sw g"></i>2024</span><span><i class="sw l"></i>2025</span><span><i class="sw dl"></i>2026</span></div>
+    <div class="fz" id="fz"></div><div class="fzm" id="fzm"></div>
+    <ul class="fzn" id="fzn"></ul>
+    <p class="small" id="rxf" style="margin-top:16px;font-size:13px;color:var(--mute)"></p>
+  </div></section>
 
   <section class="band">
     <div class="in">
@@ -284,6 +308,38 @@ footer .fc{display:inline-flex;flex-wrap:wrap;gap:8px 24px}
       return `<section class="band sep"><div class="in"><span class="disp n">${esc(t.n)}</span><div><h2>${esc(t.nome)}</h2><p>${esc(t.tese)}</p></div></div></section>` +
         `<section class="band"><div class="in"><div class="th"><div><h4>O que os dados mostram</h4><p>${esc(t.dado)}</p></div><div><h4>Solução</h4><p>${esc(t.solucao)}</p></div><div class="m"><h4>O que acompanhamos</h4><p>${esc(t.metrica)}</p></div></div><ul class="sp">${ent}</ul></div></section>`;
     }).join('');
+
+    /* radiografia */
+    const R = D.radiografia;
+    if (R) {
+      const k = v => `€${Math.round(v / 1000)}K`;
+      const MM = R.meses;
+      document.getElementById('rxs').textContent = `Meta: ${k(R.meta)} · novembro e dezembro: ${k(MM[10].meta + MM[11].meta)}`;
+      document.getElementById('rxf').textContent = R.fonte;
+      const el = document.getElementById('rx');
+      const draw = () => {
+        const Wd = el.clientWidth, Hd = el.clientHeight, pl = 44, pb = 28, pt = 16;
+        const max = Math.max(...MM.map(r => Math.max(r.meta, r.y2024 || 0, r.y2025 || 0, r.y2026 || 0))) * 1.08;
+        const bw = (Wd - pl) / 12, Y = v => pt + (Hd - pt - pb) * (1 - v / max), cx = i => pl + bw * i + bw / 2;
+        let g = '';
+        [0, 25000, 50000, 75000, 100000].filter(v => v < max).forEach(v => { g += `<line x1="${pl}" x2="${Wd}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text class="t" x="${pl - 8}" y="${Y(v) + 4}" text-anchor="end">${v ? k(v) : '0'}</text>`; });
+        MM.forEach((r, i) => {
+          const h = Y(0) - Y(r.meta);
+          g += `<rect x="${cx(i) - bw * 0.3}" y="${Y(r.meta)}" width="${bw * 0.6}" height="${h}" rx="6" fill="var(--red)"><title>${r.m}: meta ${k(r.meta)}</title></rect>`;
+          if (i >= 9 || Wd > 700) g += `<text class="v" x="${cx(i)}" y="${Y(r.meta) - 6}" text-anchor="middle">${k(r.meta)}</text>`;
+          g += `<text class="t" x="${cx(i)}" y="${Hd - 8}" text-anchor="middle">${r.m}</text>`;
+        });
+        const line = (key, st) => { const p = MM.map((r, i) => r[key] == null ? null : `${cx(i)},${Y(r[key])}`).filter(Boolean); return `<polyline points="${p.join(' ')}" fill="none" ${st} stroke-width="2"/>`; };
+        g += line('y2024', 'stroke="#9a9a9a"') + line('y2025', 'stroke="var(--ink)"') + line('y2026', 'stroke="var(--ink)" stroke-dasharray="5 4"');
+        el.innerHTML = `<svg viewBox="0 0 ${Wd} ${Hd}" role="img" aria-label="Meta mensal de 2027 face às vendas de 2024, 2025 e 2026">${g}</svg>`;
+      };
+      const ro = new ResizeObserver(draw); ro.observe(el);
+      const F = R.fases;
+      document.getElementById('fz').innerHTML = F.map(f => `<div class="${f.investir}" style="grid-column:${f.de} / ${f.ate + 1}">${esc(f.nome)}</div>`).join('');
+      document.getElementById('fzm').innerHTML = MM.map(r => `<span>${r.m}</span>`).join('');
+      const lab = { sim: 'Investir', parcial: 'Investir pouco', nao: 'Não investir' };
+      document.getElementById('fzn').innerHTML = F.map(f => `<li class="${f.investir}"><b>${esc(f.nome)}</b><em>${lab[f.investir]}</em><span>${esc(MM[f.de - 1].m)}${f.ate > f.de ? '–' + esc(MM[f.ate - 1].m) : ''} · ${esc(f.nota)}</span></li>`).join('');
+    }
   };
 
   fetch('data.json').then(r => r.json()).then(render).catch(() => {

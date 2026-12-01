@@ -1,5 +1,5 @@
 {
-  "versao": "V13",
+  "versao": "V14",
   "atualizado": "2026-12-01",
   "inicio": "2027-01-01",
   "fim": "2027-12-31",
@@ -474,5 +474,132 @@
         }
       ]
     }
-  ]
+  ],
+  "radiografia": {
+    "meta": 500000,
+    "fonte": "Shopify, vendas totais por mês. 2025 e 2026 só loja online, até outubro (novembro e dezembro em curso). A meta de 2027 reparte os €500K pelo peso médio de cada mês em 2024 e 2025.",
+    "meses": [
+      {
+        "m": "jan",
+        "y2024": 22099,
+        "y2025": 29577,
+        "y2026": 35551,
+        "meta": 42000
+      },
+      {
+        "m": "fev",
+        "y2024": 13870,
+        "y2025": 25187,
+        "y2026": 22164,
+        "meta": 31000
+      },
+      {
+        "m": "mar",
+        "y2024": 9143,
+        "y2025": 33244,
+        "y2026": 20295,
+        "meta": 32000
+      },
+      {
+        "m": "abr",
+        "y2024": 8553,
+        "y2025": 21953,
+        "y2026": 14850,
+        "meta": 23500
+      },
+      {
+        "m": "mai",
+        "y2024": 13779,
+        "y2025": 27627,
+        "y2026": 22244,
+        "meta": 32500
+      },
+      {
+        "m": "jun",
+        "y2024": 10054,
+        "y2025": 17240,
+        "y2026": 15972,
+        "meta": 22000
+      },
+      {
+        "m": "jul",
+        "y2024": 18729,
+        "y2025": 18250,
+        "y2026": 13428,
+        "meta": 34000
+      },
+      {
+        "m": "ago",
+        "y2024": 11374,
+        "y2025": 16240,
+        "y2026": 22831,
+        "meta": 24000
+      },
+      {
+        "m": "set",
+        "y2024": 25564,
+        "y2025": 16404,
+        "y2026": 25023,
+        "meta": 37500
+      },
+      {
+        "m": "out",
+        "y2024": 25553,
+        "y2025": 32822,
+        "y2026": 33046,
+        "meta": 48000
+      },
+      {
+        "m": "nov",
+        "y2024": 44722,
+        "y2025": null,
+        "y2026": null,
+        "meta": 75000
+      },
+      {
+        "m": "dez",
+        "y2024": 58555,
+        "y2025": null,
+        "y2026": null,
+        "meta": 98500
+      }
+    ],
+    "fases": [
+      {
+        "de": 1,
+        "ate": 1,
+        "nome": "Manter",
+        "investir": "parcial",
+        "nota": "Saldos e quem comprou no Natal. Só email, sem media paga."
+      },
+      {
+        "de": 2,
+        "ate": 7,
+        "nome": "Construir",
+        "investir": "nao",
+        "nota": "Cada mês vale 4 a 7% do ano. É quando se constrói o site. Media paga rende pouco."
+      },
+      {
+        "de": 8,
+        "ate": 8,
+        "nome": "Pausa",
+        "investir": "nao",
+        "nota": "Medir e corrigir."
+      },
+      {
+        "de": 9,
+        "ate": 10,
+        "nome": "Preparar",
+        "investir": "parcial",
+        "nota": "Captar subscritores e lista de espera. Campanhas de pré-inverno, sem descontos."
+      },
+      {
+        "de": 11,
+        "ate": 12,
+        "nome": "Colher",
+        "investir": "sim",
+        "nota": "Novembro e dezembro valem 35% do ano. Media paga, email duas vezes por semana e presentes."
+      }
+    ]
+  }
 }
