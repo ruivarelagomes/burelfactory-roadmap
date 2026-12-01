@@ -1,5 +1,5 @@
 {
-  "versao": "V8",
+  "versao": "V9",
   "atualizado": "2026-12-01",
   "inicio": "2027-01-01",
   "fim": "2027-12-31",
@@ -30,8 +30,8 @@
       "n": "01",
       "nome": "Ser encontrada pela IA",
       "tese": "Cada vez mais clientes perguntam a um assistente de IA antes de pesquisar. A Burel aparece pouco porque os dados dos produtos estão incompletos.",
-      "dado": "€33K em vendas de produtos sem tipo de produto. Os resumos de IA do Google foram uma das causas da queda na Alemanha em 2026.",
-      "solucao": "Dados de produto completos (tipo, material, dimensões, cuidados), dados estruturados em todas as páginas, catálogo aberto aos assistentes de IA pelo canal Agentic do Shopify, e respostas às perguntas frequentes em cada produto.",
+      "dado": "Na Shopify, o tráfego vindo de IA cresceu 8 vezes e as encomendas 13 vezes no 1.º trimestre de 2026. A Burel tem €33K em vendas de produtos sem tipo de produto.",
+      "solucao": "Dados de produto completos (tipo, material, dimensões, cuidados), dados estruturados em todas as páginas, elegibilidade confirmada no Shopify Catalog e no canal Agentic (ChatGPT, Copilot, Gemini), e respostas às perguntas frequentes em cada produto.",
       "metrica": "Visitas e encomendas vindas de assistentes de IA, medidas a partir de abril.",
       "entregas": [
         {
@@ -58,6 +58,24 @@
               "tipo": "noar",
               "data": "2027-03-15",
               "nome": "No ar",
+              "feito": false
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "nome": "Visibilidade em IA, medida todos os meses (Casulo)",
+          "curto": "Medição IA",
+          "continuo": true,
+          "inicio": "2027-03-15",
+          "fim": "2027-12-17",
+          "nota": "Todos os meses: onde a Burel aparece no ChatGPT, Gemini, Perplexity e resumos de IA do Google, e o que corrigir.",
+          "cliente": "Sem tarefas.",
+          "passos": [
+            {
+              "tipo": "relatorio",
+              "data": "2027-04-30",
+              "nome": "Primeiro relatório de visibilidade",
               "feito": false
             }
           ]
@@ -373,6 +391,73 @@
             }
           ],
           "nota": "O cliente carrega uma foto do espaço e a IA sugere a manta e as almofadas que combinam. Também pode escolher o par à mão."
+        },
+        {
+          "id": "C",
+          "nome": "Presentes com etiqueta personalizada",
+          "curto": "Presentes",
+          "inicio": "2027-10-11",
+          "fim": "2027-10-29",
+          "nota": "A etiqueta personalizada (€25) passa a aparecer no configurador e no pré-checkout. Campanhas de casamento, nascimento e Natal.",
+          "cliente": "Prazos de produção da etiqueta.",
+          "passos": [
+            {
+              "tipo": "reuniao",
+              "data": "2027-11-03",
+              "nome": "Apresentação",
+              "feito": false
+            },
+            {
+              "tipo": "aprovacao",
+              "data": "2027-11-05",
+              "nome": "Aprovação por escrito",
+              "feito": false
+            },
+            {
+              "tipo": "noar",
+              "data": "2027-11-08",
+              "nome": "No ar",
+              "feito": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "07",
+      "nome": "Os hotéis como montra",
+      "tese": "Os hóspedes dos Burel Mountain Hotels dormem com as mantas, mas nada no quarto lhes diz onde as comprar.",
+      "dado": "Ainda sem dado. O código próprio dos hotéis mede-o a partir do primeiro mês.",
+      "solucao": "Cartão com QR em cada quarto, que abre uma página com as peças daquele quarto e um código próprio dos hotéis.",
+      "metrica": "Vendas com o código dos hotéis.",
+      "entregas": [
+        {
+          "id": "A",
+          "nome": "QR nos quartos",
+          "curto": "Hotéis",
+          "inicio": "2027-08-30",
+          "fim": "2027-09-24",
+          "cliente": "Lista das peças em cada quarto e impressão dos cartões.",
+          "passos": [
+            {
+              "tipo": "reuniao",
+              "data": "2027-10-13",
+              "nome": "Apresentação",
+              "feito": false
+            },
+            {
+              "tipo": "aprovacao",
+              "data": "2027-10-15",
+              "nome": "Aprovação por escrito",
+              "feito": false
+            },
+            {
+              "tipo": "noar",
+              "data": "2027-10-18",
+              "nome": "No ar",
+              "feito": false
+            }
+          ]
         }
       ]
     }
