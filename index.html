@@ -137,7 +137,7 @@ footer .fc{display:inline-flex;flex-wrap:wrap;gap:8px 24px}
 @page{size:A4 landscape;margin:12mm}@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.flag i{font-size:10px}.bar{font-size:10px}.side{display:none}main{margin:0}.next{display:none}.band{padding:24px 0}.sep{background:#fff;color:var(--ink);border-top:2px solid var(--ink)}.sep .n{color:var(--red)}.sep p{color:var(--mute)}footer{background:#fff;color:var(--ink);border-top:1px solid var(--ink)}li{break-inside:avoid}.scroll{overflow:visible}.cal{min-width:0}}
 
 .cal{min-width:1400px;grid-template-columns:270px minmax(0,1fr)}.cal .lab div,.cal .tr{height:88px}.cal .tr.mh,.cal .lab .mh{height:48px}.cal .lab div{gap:12px;font-size:15px;line-height:1.25;padding-right:12px}.cal .lab b{font-family:var(--disp);font-weight:400;font-size:24px;line-height:1}
-.bar.ab{background:var(--pink);color:transparent;top:22px;height:6px}
+.bar.ab{background:var(--pink);color:transparent;top:22px;height:6px}.bar.cont{background:repeating-linear-gradient(90deg,var(--red) 0 10px,transparent 10px 16px);color:transparent;top:74px;height:4px;border-radius:0}.sw.c{border-radius:0;height:4px;background:repeating-linear-gradient(90deg,var(--red) 0 8px,transparent 8px 12px)}
 .knot.r{background:var(--ink);top:72px;width:12px;height:12px;margin-left:-6px}
 .flag{height:62px}.flag i{font-size:12px}.bar{font-size:12px}
 .sw.p{background:var(--pink)}.sw.d{width:12px;height:12px;border-radius:50%;background:var(--ink)}
@@ -173,6 +173,7 @@ footer .fc{display:inline-flex;flex-wrap:wrap;gap:8px 24px}
       <div class="key">
         <span><i class="sw"></i>Construção</span>
         <span><i class="sw p"></i>Teste A/B</span>
+        <span><i class="sw c"></i>Otimização contínua (Casulo)</span>
         <span><i class="sw d"></i>Apresentação</span>
         <span><i class="sw h"></i>Estúdio fechado ou pausa</span>
         <span><em class="st ok">✓ Feito</em></span>
@@ -248,7 +249,7 @@ footer .fc{display:inline-flex;flex-wrap:wrap;gap:8px 24px}
     const row = t => {
       let h = '';
       t.entregas.forEach(e => {
-        h += `<span class="bar" style="left:calc(${X(e.inicio)}% + 2px);width:calc(${W(e.inicio, e.fim)}% - 4px)" title="${esc(e.nome)} · ${curto(e.inicio)} a ${curto(e.fim)}">${esc(e.curto)}</span>`;
+        h += `<span class="bar${e.continuo ? ' cont' : ''}" style="left:calc(${X(e.inicio)}% + 2px);width:calc(${W(e.inicio, e.fim)}% - 4px)" title="${esc(e.nome)} · ${curto(e.inicio)} a ${curto(e.fim)}">${esc(e.curto)}</span>`;
         if (e.teste) h += `<span class="bar ab" style="left:calc(${X(e.teste.inicio)}% + 2px);width:calc(${W(e.teste.inicio, e.teste.fim)}% - 4px)" title="${esc(e.teste.nome)}">A/B</span>`;
         e.passos.forEach(p => {
           if (p.tipo === 'reuniao') h += `<span class="knot r" style="left:${X(p.data)}%" title="${dia(p.data)} ${curto(p.data)} · Reunião · ${esc(e.nome)}"></span>`;
